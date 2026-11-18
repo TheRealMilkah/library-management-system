@@ -1,9 +1,11 @@
-
 import { Module } from '@nestjs/common';
 import { createObserveModule } from '@nestjs/observe';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { PrismaModule } from './prisma/prisma.module';
+import { GenresModule } from './genres/genres.module';
+import { BooksModule } from './books/books.module';
+import { AuthModule } from './auth/auth.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -13,6 +15,9 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       serviceId: 'library-management-system',
     }),
     PrismaModule,
+    GenresModule,
+    BooksModule,
+    AuthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
