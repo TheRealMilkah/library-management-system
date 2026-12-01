@@ -1,6 +1,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import api from '../api/axios'
+import Navbar from '../components/Navbar'
 import SearchBar from '../components/SearchBar'
 import BookGrid from '../components/BookGrid'
 
@@ -29,6 +30,8 @@ function HomePage() {
 
   return (
     <main className="min-h-screen bg-slate-50">
+      <Navbar />
+
       <header className="bg-slate-900 px-6 py-12 text-white">
         <div className="mx-auto max-w-7xl">
           <p className="mb-2 text-sm font-medium uppercase tracking-wider text-blue-300">
